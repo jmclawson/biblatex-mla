@@ -118,7 +118,7 @@
           }
       \map{% DOI url to doi
            \step[fieldsource=url, match=\regexp{dx.doi.org/(.+)}, fieldtarget=doi]
-           \step[fieldsource=doi, match=\regexp{http(s)?://dx.doi.org/(.+)}, replace=\regexp{$1}]
+           \step[fieldsource=doi, match=\regexp{https?://dx\.doi\.org/(.+)}, replace=\regexp{$1}]
            \step[fieldsource=doi, match=\regexp{dx.doi.org/(.+)}, replace=\regexp{$1}]
           }
 		   %       \map{% doi to url when eprinttype set and url empty

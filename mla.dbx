@@ -30,7 +30,7 @@
   supplementalb
 }
 \DeclareDatamodelEntryfields[mlasource]{
-  jkauthor,
+  author,
   authortype,
   title,
   titletype,
